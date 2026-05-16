@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pacman</title>
+  </head>
+  <body style="margin: 0px; background-color: black; overflow-y: hidden; overflow-x: hidden">
+    <div id="game-wrapper" style="position: relative; width: 420px; height: 500px">
+      <canvas id="canvas" width="420" height="500"></canvas>
+      <div id="tgs-bonus" style="position: absolute; left: 8px; top: 8px; width: 32px; height: 32px; display: none"></div>
+    </div>
+    <div style="display: block">
+      <img id="animations" src="assets/animations.gif" alt="" />
+      <img id="ghosts" src="assets/ghost.png" alt="" />
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/pako@2.1.0/dist/pako.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie.min.js"></script>
+    <script src="ghost.js"></script>
+    <script src="pacman.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
